@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Faith 👋
 
-<!--
-**maingi312/maingi312** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student passionate about technology, programming and creating solutions through software development.
+
+### 💻 Technologies & Tools
+
+- HTML
+- CSS
+- JavaScript
+- Python
+- Java
+- C++
+- MySQL
+- Git & GitHub
+
+### 🚀 Current Projects
+
+**Briikits** – A football jersey e-commerce platform designed to help customers discover and customize football kits.
+
+### 🌱 Currently Learning
+
+- Web Development
+- Software Engineering
+- Database Management
+- Artificial Intelligence
+- Data Structures and Algorithms
+
+### 🎯 My Goals
+
+- Become a skilled software developer.
+- Build useful real-world applications.
+- Contribute to open-source projects.
+- Collaborate with other developers.
+
+### 🤝 Let's Connect
+
+Feel free to explore my repositories and follow my development journey!
+
+**Keep learning. Keep building. Keep growing.**
